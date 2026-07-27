@@ -1,0 +1,174 @@
+/* Base styles for ShopVerse */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Category Module Custom Styles & Hover Animations */
+.category-card {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+  cursor: pointer;
+  background: #ffffff;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12), 0 10px 10px rgba(0, 0, 0, 0.06) !important;
+}
+
+.category-img-wrapper {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+  background-color: #e9ecef;
+}
+
+.category-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease-in-out;
+}
+
+.category-card:hover .category-img {
+  transform: scale(1.08);
+}
+
+.category-badge-overlay {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  backdrop-filter: blur(8px);
+  background: rgba(13, 110, 253, 0.85) !important;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.category-card-body {
+  padding: 1.25rem;
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.category-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #212529;
+  transition: color 0.2s ease;
+}
+
+.category-card:hover .category-title {
+  color: #0d6efd;
+}
+
+/* Product Listing Custom Styles & Hover Animations */
+.product-card {
+  transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+  background: #ffffff;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+.product-img-wrapper {
+  height: 200px;
+  overflow: hidden;
+  background-color: #f1f3f5;
+}
+
+.product-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-card-img {
+  transform: scale(1.06);
+}
+
+.wishlist-btn {
+  z-index: 5;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.wishlist-btn:hover {
+  transform: scale(1.15);
+}
+
+.pulse-heart {
+  animation: heartPulse 0.4s ease-in-out;
+}
+
+@keyframes heartPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.35); }
+  100% { transform: scale(1); }
+}
+
+.view-details-btn {
+  transition: all 0.2s ease;
+}
+
+.view-details-btn:hover {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
+
+/* Drag & Drop Upload Zone Styles */
+.drag-drop-zone {
+  border-width: 2px !important;
+  transition: all 0.25s ease-in-out;
+}
+
+.drag-drop-zone:hover {
+  border-color: #0d6efd !important;
+  background-color: rgba(13, 110, 253, 0.05) !important;
+}
+
+.preview-thumb-wrapper {
+  position: relative;
+  background-color: #e9ecef;
+}
+
+/* Product Details Module Styles */
+.cursor-crosshair {
+  cursor: crosshair;
+}
+
+.product-zoom-wrapper img {
+  pointer-events: none;
+}
+
+.transition-all {
+  transition: all 0.2s ease;
+}
+
+.fs-7 {
+  font-size: 0.75rem;
+}
+
+.fs-8 {
+  font-size: 0.65rem;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
